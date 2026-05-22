@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "854925037746",
+    "project_id": "faculty-assitance",
+    "storage_bucket": "faculty-assitance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:854925037746:android:c0e1de1c68d3d43dd579ab",
+        "android_client_info": {
+          "package_name": "com.example.faculty_assistance_system"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "854925037746-2m33si0t7n6mi80uspf30pvuht9sbma0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.faculty_assistance_system",
+            "certificate_hash": "74e5e43fb30edacb5424073775ba5319179d2776"
+          }
+        },
+        {
+          "client_id": "854925037746-op4qib51kf559jca4u2hotlog16n1h3l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBv4mnkc-65OtiCqr35lsSupCwlRi21dQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "854925037746-op4qib51kf559jca4u2hotlog16n1h3l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
